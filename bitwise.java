@@ -18,6 +18,7 @@ int righta = a>>1;
 int leftb = b<<1;
 int rightb =b>>1;
 
+System.out.println("bitwise AND: " + and);
 System.out.println("bitwise or: " + or);
 System.out.println("bitwise xor: " + xor);
 System.out.println("bitwise nota: " + nota);
